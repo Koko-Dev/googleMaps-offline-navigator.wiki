@@ -14,15 +14,32 @@
       * [Getting started with Preact and Progressive Web Apps](https://blog.moove-it.com/getting-started-preact-progressive-web-apps/)
 
 3. ## Backend Architecture
-      * **ExpressJS** - The Web Application Framework
-      * **Mongoose**- The Object Document Mapper (ODM) that allows you to define objects with a strongly-typed 
+      *  **expressJS** - The Web Application Framework
+      * **mongoose**- The Object Document Mapper (ODM) that allows you to define objects with a strongly-typed 
                   schema that is mapped to a MongoDB document.  
            * [mongoose: elegant mongodb object modeling for node.js](http://mongoosejs.com/)
            * [An Introduction to Mongoose for MongoDB and Node.js](https://code.tutsplus.com/articles/an-introduction-to-mongoose-for-mongodb-and-nodejs--cms-29527)
 
-      * **Mocha**-The testing framework.
-      * **Morgan**- JS logging
-      * **Helmet**- Security for **ExpressJS** apps allowing creation of HTTP headers
+      * **mocha**-The testing framework.
+      * **morgan**- JS logging
+      * **helmet**- Security for **ExpressJS** apps allowing creation of HTTP headers
+      * **body-parser**- This parser accepts any Unicode encoding of the body and supports automatic inflation of gzip and deflate encodings
+           * [expressjs/body-parser on Github](https://github.com/expressjs/body-parser)
+      * **nodemon**- Watches for changed files with a directory and will restart the server when there are changes
+           * [npmjs nodemon package details](https://www.npmjs.com/package/nodemon)
+      *  **Google Maps APIs**- Google Maps data gives you accurate real-time informations for mapping, navigation and places.
+           *  [Google Maps Api Home](https://developers.google.com/maps/
+
+4.  ## Databases
+
+     * **MongoDB**- "MongoDB is a document database with the scalability and flexibility that you want with the querying and indexing that you need”
+           * [MongoDB Homepage](https://www.mongodb.com/)
+
+
+
+
+
+
 
 
                    

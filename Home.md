@@ -32,8 +32,14 @@
 
 4.  ## Databases
 
-     * **MongoDB**- "MongoDB is a document database with the scalability and flexibility that you want with the querying and indexing that you need”
-           * [MongoDB Homepage](https://www.mongodb.com/)
+     * **MongoDB**- "MongoDB is a document database with the scalability and flexibility that you want with the querying and indexing that you need."
+           *  [MongoDB Homepage](https://www.mongodb.com/)
+
+
+## Architectural Diagrams ##
+
+
+
 
 
 

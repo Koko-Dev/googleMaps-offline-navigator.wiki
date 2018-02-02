@@ -39,6 +39,11 @@
 ## Architectural Diagrams ##
 
 
+![The App Map](googleMaps-offline-navigator/wiki-diagrams/appmap.png)
+
+
+![Offline Map](googleMaps-offline-navigator/wiki-diagrams/offlinemap.png)
+
 
 
 

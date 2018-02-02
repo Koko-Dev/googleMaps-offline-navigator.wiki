@@ -38,9 +38,9 @@
 
 ## Architectural Diagrams ##
 
-![The App Map](googleMaps-offline-navigator/wiki-diagrams/appmap.png)
+[[googleMaps-offline-navigator/wiki-diagrams/appmap.png |The Relationship between Frontend, Backend, and the Google Maps API]]
 
-![Offline Map of Project Dependencies](googleMaps-offline-navigator/wiki-diagrams/offlinemap.png)
+![Offline Map of Project Dependencies](googleMaps-offline-navigator/wiki-diagrams/offlinemap.png "An Intricate Look at Offline Map Dependencies")
 
 
 

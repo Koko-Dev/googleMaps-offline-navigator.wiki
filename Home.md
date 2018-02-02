@@ -38,11 +38,13 @@
 
 ## Architectural Diagrams ##
 
+[[https://github.com/Koko-Dev/googleMaps-offline-navigator/blob/development/wiki-diagrams/appmap.png|alt=appmap]]
 
-![The App Map](googleMaps-offline-navigator/wiki-diagrams/appmap.png)
+[[https://github.com/Koko-Dev/googleMaps-offline-navigator/blob/development/wiki-diagrams/offlinemap.png|alt=appmap]]
 
 
-![Offline Map](googleMaps-offline-navigator/wiki-diagrams/offlinemap.png)
+
+
 
 
 

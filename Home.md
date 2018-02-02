@@ -38,6 +38,11 @@
 
 ## Architectural Diagrams ##
 
+![The App Map](googleMaps-offline-navigator/wiki-diagrams/appmap.png)
+
+![Offline Map of Project Dependencies](googleMaps-offline-navigator/wiki-diagrams/offlinemap.png)
+
+
 
 
 

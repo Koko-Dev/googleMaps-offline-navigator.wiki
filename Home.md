@@ -28,7 +28,7 @@
       * **nodemon**- Watches for changed files with a directory and will restart the server when there are changes
            * [npmjs nodemon package details](https://www.npmjs.com/package/nodemon)
       *  **Google Maps APIs**- Google Maps data gives you accurate real-time informations for mapping, navigation and places.
-           *  [Google Maps Api Home](https://developers.google.com/maps/
+           *  [Google Maps Api Home](https://developers.google.com/maps/)
 
 4.  ## Databases
 

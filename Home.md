@@ -40,7 +40,7 @@
 
 [[https://github.com/Koko-Dev/googleMaps-offline-navigator/blob/development/wiki-diagrams/appmap.png|alt=appmap]]
 
-[[https://github.com/Koko-Dev/googleMaps-offline-navigator/blob/development/wiki-diagrams/offlinemap.png|alt=appmap]]
+[[https://github.com/Koko-Dev/googleMaps-offline-navigator/blob/development/wiki-diagrams/offlinemap.png|alt=offlinemap1]]
 
 
 
